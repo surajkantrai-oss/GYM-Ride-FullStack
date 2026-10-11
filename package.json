@@ -7,11 +7,11 @@
     "node": ">=20.19.0"
   },
   "scripts": {
-    "build": "pnpm --filter @gymride/backend build && pnpm --filter @gymride/admin-panel build && pnpm --filter @gymride/partner-panel build",
-    "dev": "pnpm --parallel --filter @gymride/backend --filter @gymride/admin-panel --filter @gymride/partner-panel dev",
-    "dev:backend": "pnpm --filter @gymride/backend start:dev",
-    "dev:admin": "pnpm --filter @gymride/admin-panel dev",
-    "dev:partner": "pnpm --filter @gymride/partner-panel dev",
+    "build": "node init && pnpm --filter @gymride/backend build && pnpm --filter @gymride/admin-panel build && pnpm --filter @gymride/partner-panel build",
+    "dev": "node init && pnpm --parallel --filter @gymride/backend --filter @gymride/admin-panel --filter @gymride/partner-panel dev",
+    "dev:backend": "node init && pnpm --filter @gymride/backend start:dev",
+    "dev:admin": "node init && pnpm --filter @gymride/admin-panel dev",
+    "dev:partner": "node init && pnpm --filter @gymride/partner-panel dev",
     "format": "pnpm --filter @gymride/backend format",
     "format:check": "pnpm -r --if-present format:check",
     "lint": "pnpm --filter @gymride/backend lint && pnpm --filter @gymride/admin-panel lint && pnpm --filter @gymride/partner-panel lint",
