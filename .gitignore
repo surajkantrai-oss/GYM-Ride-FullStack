@@ -1,8 +1,7 @@
 node_modules/
 .pnpm-store/
-.env
-.env.*
 !.env.example
+!.env.docker.example
 dist/
 build/
 output/
@@ -24,7 +23,7 @@ coverage/
 *.log
 .DS_Store
 .idea/
-.vscode/
 tmp/
 temp/
 backend/prisma/*.db
+config.bat
